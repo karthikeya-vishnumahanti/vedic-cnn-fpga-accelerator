@@ -1,0 +1,28 @@
+# Vivado & Simulation build artifacts
+sim_build/
+vivado_build/
+*.jou
+*.log
+*.str
+*.wdb
+*.pb
+*.dcp
+*.vvp
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+
+# Python cache / test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
